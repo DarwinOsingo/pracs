@@ -1,11 +1,8 @@
-
-current_users = ['admin', 'jaden', 'maria', 'ethan', 'sophia']
-
-
-new_users = ['ethan', 'olivia', 'sophia', 'liam', 'noah']
-if new_users in current_users:
-    print("sorry youll have to enter a new username")
-else:
-    for username in new_users:
-        print(f"welcome {username}")
-    
+available_toppings = ['mushrooms', 'olives', 'green peppers',
+ 'pepperoni', 'pineapple', 'extra cheese']
+requested_toppings = ['mushrooms', 'french fries', 'extra cheese']
+for requested_topping in requested_toppings:
+    if requested_topping in available_toppings:
+        print("your good")
+    else:
+        print("sorry we dont have that topping here")
